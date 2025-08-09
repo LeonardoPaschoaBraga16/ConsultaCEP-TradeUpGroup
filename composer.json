@@ -1,0 +1,15 @@
+{
+    "name": "leo/consulta-cep-php",
+    "autoload": {
+        "psr-4": {
+            "Leo\\ConsultaCepPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Leonardo Paschoa",
+            "email": "78983450+LeonardoPaschoaBraga16@users.noreply.github.com"
+        }
+    ],
+    "require": {}
+}
